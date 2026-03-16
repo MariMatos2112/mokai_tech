@@ -1,0 +1,115 @@
+LANDING PAGE COPY QUESTIONNAIRE - MOCAITECH
+
+1. BRAND FUNDAMENTALS
+Company name: MocaiTech
+Brand subtitle: Smart technology, built with care.
+Brand personality: Corporate, reliable, technical, collaborative, and growth-oriented.
+Company summary: MocaiTech develops custom software solutions for businesses, combining smart technology with careful development and close collaboration with its clients.
+
+2. CONTACT AND SOCIAL MEDIA
+Email: contato@mocaitech.com
+Phone / WhatsApp: (to be defined)
+LinkedIn: (to be defined)
+Instagram: (to be defined)
+Other social media: GitHub (to be defined)
+
+3. NAVIGATION LABELS
+About
+Technology
+Team
+Projects
+Culture
+Contact
+Header CTA: Talk to MocaiTech
+
+4. HERO SECTION
+Eyebrow: Custom software for companies that want to grow with technology
+Title: Smart technology, built with care.
+Description: At MocaiTech, we develop custom software tailored to the real processes and needs of each business.
+Primary CTA: Talk to MocaiTech
+Secondary CTA: Explore our projects
+
+Trust bar:
+- Custom software development
+- Modern and scalable architecture
+- Full technology team
+
+Orbit tags:
+- SaaS development
+- Integrations and APIs
+- Cloud and infrastructure
+- Process automation
+
+Cockpit:
+Title: MocaiTech development pipeline
+Label: Delivery flow
+Description: Planning, architecture, development, QA, and deployment in one clear flow.
+
+Metrics:
+6 technology specialists
+4+ companies served
+100% custom projects
+
+5. ABOUT SECTION
+Eyebrow: About MocaiTech
+Title: Smart technology developed with care and collaboration.
+Description: MocaiTech creates tailor-made technology solutions and supports the entire development lifecycle.
+
+Mission: Develop software that solves real business problems.
+Vision: Be recognized as a reliable technology company.
+Value proposition: Clients hire a complete team of specialists.
+
+6. DIFFERENTIALS
+Full technology team
+Truly custom software
+Architecture built to grow
+System integrations
+Technical quality
+Long-term partnership
+
+7. TECHNOLOGY STACK
+Frontend: React, Next.js
+Backend: Node.js, Go, Python
+Mobile: Flutter
+Cloud: AWS
+Data: PostgreSQL, Prisma, Knex
+
+8. TEAM
+Marianne Matos - Founder
+Gustavo Nobre - Software Engineer
+Jessica Silva - Developer
+Giovana Souza - Developer
+Lucas Magalhaes - Developer
+Vitorya Guimaraes - Developer
+
+9. CASE STUDIES
+Internal corporate system
+Stack: React, Go
+
+Dhemax IoT system
+Stack: Flutter, Go, React
+
+10. CULTURE
+Collaboration
+Technical quality
+Continuous learning
+Responsibility
+
+11. PROCESS
+1 Discovery
+2 Architecture
+3 Development
+4 QA
+5 Deployment
+6 Evolution
+
+12. TESTIMONIALS
+Section not used at the moment.
+
+13. FINAL CTA
+Title: Build your next solution with MocaiTech
+Fields: Name, Email, Context
+Button: Send message
+
+14. FOOTER
+MocaiTech - Smart technology, built with care.

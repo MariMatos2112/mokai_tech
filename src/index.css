@@ -1,0 +1,177 @@
+:root {
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #f5f7ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --navy-electric: #390099ff;
+  --dark-raspberry: #9e0059ff;
+  --hot-fuchsia: #ff0054ff;
+  --blaze-orange: #ff5400ff;
+  --amber-gold: #ffbd00ff;
+  --color-bg: #0d0d10;
+  --color-surface: rgba(24, 24, 28, 0.7);
+  --color-surface-strong: rgba(32, 32, 40, 0.82);
+  --color-border: rgba(158, 0, 89, 0.28);
+  --color-border-strong: rgba(158, 0, 89, 0.45);
+  --color-text: #fff4f6;
+  --color-text-soft: #ffd1df;
+  --color-ink-strong: #0a0015;
+  --color-primary: var(--amber-gold);
+  --color-primary-light: var(--blaze-orange);
+  --color-accent: var(--hot-fuchsia);
+  --color-accent-soft: var(--blaze-orange);
+  --color-accent-strong: var(--amber-gold);
+  --page-background:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.03), transparent 34%),
+    radial-gradient(circle at 82% 10%, rgba(255, 255, 255, 0.02), transparent 32%),
+    linear-gradient(180deg, #0b0b0f 0%, #0d0f14 52%, #0b0b0f 100%);
+  --glass-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02)), rgba(24, 24, 28, 0.7);
+  --glass-border: rgba(158, 0, 89, 0.28);
+  --glass-shadow: 0 20px 44px rgba(20, 0, 50, 0.32);
+  --glass-blur: 12px;
+  --header-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    rgba(24, 24, 28, 0.8);
+  --hero-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02)),
+    linear-gradient(180deg, rgba(24, 24, 28, 0.9), rgba(24, 24, 28, 0.7));
+  --control-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+    rgba(255, 255, 255, 0.04);
+  --control-border: rgba(158, 0, 89, 0.28);
+  --control-active-surface:
+    linear-gradient(145deg, rgba(255, 189, 0, 0.26), rgba(255, 0, 84, 0.22)),
+    rgba(255, 255, 255, 0.08);
+  --control-active-border: rgba(255, 0, 84, 0.5);
+  --control-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  --page-orb-primary: radial-gradient(circle, rgba(255, 0, 84, 0.16), rgba(255, 0, 84, 0));
+  --page-orb-secondary: radial-gradient(circle, rgba(255, 189, 0, 0.14), rgba(255, 189, 0, 0));
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.9rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 28px 80px rgba(4, 7, 18, 0.34);
+  --transition-base: 220ms ease;
+  --transition-entrance: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root[data-theme='light'] {
+  color: #24003f;
+  --color-bg: #fff3f7;
+  --color-surface: rgba(255, 255, 255, 0.82);
+  --color-surface-strong: rgba(255, 250, 245, 0.94);
+  --color-border: rgba(158, 0, 89, 0.2);
+  --color-border-strong: rgba(158, 0, 89, 0.32);
+  --color-text: #24003f;
+  --color-text-soft: #6b1a4a;
+  --color-ink-strong: #ffffff;
+  --page-background:
+    radial-gradient(circle at 18% 10%, rgba(57, 0, 153, 0.08), transparent 30%),
+    radial-gradient(circle at 82% 12%, rgba(158, 0, 89, 0.08), transparent 28%),
+    linear-gradient(180deg, #fff7fb 0%, #fff1f7 48%, #fff7fb 100%);
+  --glass-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.62)), rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(158, 0, 89, 0.16);
+  --glass-shadow: 0 18px 44px rgba(60, 0, 80, 0.14);
+  --header-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.56)),
+    rgba(255, 255, 255, 0.68);
+  --hero-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.5)),
+    linear-gradient(180deg, rgba(243, 236, 251, 0.92), rgba(236, 231, 246, 0.82));
+  --control-surface:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.56)),
+    rgba(255, 255, 255, 0.72);
+  --control-border: rgba(158, 0, 89, 0.2);
+  --control-active-surface:
+    linear-gradient(145deg, rgba(255, 189, 0, 0.18), rgba(255, 0, 84, 0.16)),
+    rgba(255, 255, 255, 0.9);
+  --control-active-border: rgba(255, 0, 84, 0.32);
+  --control-shadow: 0 10px 24px rgba(80, 0, 120, 0.12);
+  --page-orb-primary: radial-gradient(circle, rgba(255, 0, 84, 0.12), rgba(255, 0, 84, 0));
+  --page-orb-secondary: radial-gradient(circle, rgba(255, 189, 0, 0.12), rgba(255, 189, 0, 0));
+  --shadow-soft: 0 26px 72px rgba(80, 0, 120, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-bg);
+  background-image: var(--page-background);
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Sora', 'Manrope', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  appearance: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(255, 189, 0, 0.95);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(255, 0, 84, 0.3);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
